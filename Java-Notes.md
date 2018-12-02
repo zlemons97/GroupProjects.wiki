@@ -1,1 +1,1 @@
-Welcome to the GroupProjects wiki!
+Welcome to the GroupProjects wiki! This is a work in progress
